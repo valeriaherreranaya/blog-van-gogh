@@ -1,6 +1,3 @@
-import Link from 'next/link';
-import Image from 'next/image';
-
 const basePath = "/blog-van-gogh";
 
 const posts = [
